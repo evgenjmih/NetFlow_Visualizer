@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.paint.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.test1.GraphEditorController">
+    <top>
+        <ToolBar>
+            <Button text="Добавить девайс" onAction="#handleAddVertex"/>
+            <Button text="Импортировать девайс" onAction="#handleImportDevice"/>
+            <Button text="Удалить девайс" onAction="#handleDeleteVertex"/>
+            <Button text="Импортировать схему сети" onAction="#loadSheme"/>
+            <Button text="Импортировать информационные взаимодействия" onAction="#importApplications"/>
+            <Button text="Добавить взаимодействие" onAction="#handleAddApplication"/>
+            <Button text="Проверить настройки МСЭ" onAction="#handleIsAccess"/>
+        </ToolBar>
+    </top>
+    <center>
+        <Pane fx:id="graphPane" prefWidth="600" prefHeight="400" style="-fx-background-color: white;"/>
+    </center>
+</BorderPane>
